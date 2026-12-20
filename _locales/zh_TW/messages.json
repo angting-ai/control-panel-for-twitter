@@ -1,0 +1,714 @@
+{
+  "addAddMutedWordMenuItem": {
+    "message": "在導覽選單中加入「新增靜音文字」"
+  },
+  "addFocusedTweetAccountLocation": {
+    "message": "顯示作者的帳號所在地"
+  },
+  "addUserHoverCardAccountLocation": {
+    "message": "在使用者資訊卡中顯示帳號所在地"
+  },
+  "advancedOptions": {
+    "message": "進階"
+  },
+  "appStoreSubtitle": {
+    "description": "<= 30 characters",
+    "message": "掌控你的時間軸"
+  },
+  "appearanceOptions": {
+    "message": "外觀"
+  },
+  "backupAndRestoreOptions": {
+    "message": "備份與還原"
+  },
+  "bypassAgeVerification": {
+    "message": "略過年齡驗證"
+  },
+  "bypassMediaContextMenu": {
+    "message": "使用瀏覽器的右鍵選單"
+  },
+  "cleanTweetLinks": {
+    "message": "複製不含追蹤參數的推文連結"
+  },
+  "clearFeatureSearch": {
+    "message": "清除搜尋"
+  },
+  "customTheme": {
+    "message": "自訂主題色"
+  },
+  "customThemeInfo": {
+    "message": "請在<a>顯示設定</a>頁面中挑選自訂顏色"
+  },
+  "darkModeTheme": {
+    "message": "深色模式主題"
+  },
+  "debug": {
+    "message": "偵錯模式"
+  },
+  "debugInfo": {
+    "message": "啟用偵錯記錄，並在時間軸中顯示推文的偵錯資訊"
+  },
+  "debugLogGetElementStats": {
+    "message": "記錄 getElement() 統計資料"
+  },
+  "debugLogTimelineStats": {
+    "message": "記錄時間軸統計資料"
+  },
+  "defaultFollowingToRecent": {
+    "message": "「跟隨中」預設依「最近」排序"
+  },
+  "defaultToFollowing": {
+    "message": "預設使用「跟隨中」"
+  },
+  "defaultToLatestSearch": {
+    "message": "搜尋時預設顯示「最新」分頁"
+  },
+  "developerOptions": {
+    "message": "開發人員"
+  },
+  "disableHomeTimeline": {
+    "message": "停用首頁時間軸"
+  },
+  "disableHomeTimelineInfo": {
+    "message": "覺得自己在 Twitter 上浪費太多時間？試著停用首頁時間軸吧"
+  },
+  "disableTweetTextFormatting": {
+    "message": "停用推文中的粗體和斜體文字"
+  },
+  "disableUsSportFeatures": {
+    "message": "停用美國運動賽事功能"
+  },
+  "disabled": {
+    "message": "已停用"
+  },
+  "disableVideoLooping": {
+    "message": "停用影片重複播放"
+  },
+  "disableVideoScrolling": {
+    "message": "停用影片捲動"
+  },
+  "disabledHomeTimelineRedirect": {
+    "message": "將首頁重新導向至"
+  },
+  "dontUseChirpFont": {
+    "message": "不使用 Chirp 字型"
+  },
+  "dropdownMenuFontWeight": {
+    "message": "選單使用一般字重"
+  },
+  "enableCustomCss": {
+    "message": "自訂 CSS"
+  },
+  "enabled": {
+    "message": "已啟用"
+  },
+  "exportSettings": {
+    "message": "匯出"
+  },
+  "exportSettingsLabel": {
+    "message": "匯出設定"
+  },
+  "extensionDescription": {
+    "description": "<= 132 characters",
+    "message": "讓你更能掌控 Twitter，補上缺少的功能並改善介面"
+  },
+  "extensionDescriptionShort": {
+    "description": "<= 112 characters",
+    "message": "讓你更能掌控 Twitter，補上缺少的功能並改善介面"
+  },
+  "extensionName": {
+    "message": "Control Panel for Twitter"
+  },
+  "extensionNameDisabled": {
+    "message": "Control Panel for Twitter（已停用）"
+  },
+  "fastBlock": {
+    "message": "封鎖時略過確認"
+  },
+  "features": {
+    "message": "功能"
+  },
+  "featuresDisabledInfo": {
+    "message": "擴充功能啟用後，你的變更才會生效"
+  },
+  "fontSize": {
+    "message": "字型大小"
+  },
+  "fullWidthContent": {
+    "message": "全寬時間軸內容"
+  },
+  "fullWidthContentInfo": {
+    "message": "隱藏側邊欄，讓時間軸內容以全寬顯示"
+  },
+  "fullWidthMedia": {
+    "message": "全寬媒體和資訊卡"
+  },
+  "hideAccountSwitcher": {
+    "message": "帳號切換器"
+  },
+  "hideAdsNav": {
+    "message": "廣告"
+  },
+  "hideAiTweets": {
+    "message": "隱藏「使用 AI 製作」的推文"
+  },
+  "hideArticlesNav": {
+    "message": "文章"
+  },
+  "hideAllMetrics": {
+    "message": "全部隱藏"
+  },
+  "hideBookmarkButton": {
+    "message": "隱藏書籤按鈕"
+  },
+  "hideBookmarkMetrics": {
+    "message": "書籤"
+  },
+  "hideBusinessNav": {
+    "message": "Business"
+  },
+  "hideCalls": {
+    "message": "隱藏通話"
+  },
+  "hideChatDrawer": {
+    "message": "聊天抽屜"
+  },
+  "hideChatNav": {
+    "message": "聊天"
+  },
+  "hideCommunitiesNav": {
+    "message": "社群"
+  },
+  "hideComposeTweet": {
+    "message": "隱藏主要的「推文」按鈕"
+  },
+  "hideConnectNav": {
+    "message": "跟隨"
+  },
+  "hideCreatorStudioNav": {
+    "message": "創作者工作室"
+  },
+  "hideDiscoverSuggestions": {
+    "message": "隱藏「探索」建議"
+  },
+  "hideEditImage": {
+    "message": "隱藏「編輯圖片」按鈕"
+  },
+  "hideExploreNav": {
+    "message": "探索"
+  },
+  "hideExploreNavWithSidebar": {
+    "message": "側邊欄隱藏時顯示"
+  },
+  "hideExplorePageContents": {
+    "message": "「探索」只用來搜尋"
+  },
+  "hideExplorePageContentsInfo": {
+    "message": "隱藏搜尋框下方的分頁和內容"
+  },
+  "hideFollowingMenu": {
+    "message": "隱藏「跟隨中」的「排序方式」選單"
+  },
+  "hideFollowingMetrics": {
+    "message": "跟隨中／跟隨者"
+  },
+  "hideForYouTimeline": {
+    "message": "隱藏「為你推薦」"
+  },
+  "hideGrok": {
+    "message": "隱藏 Grok"
+  },
+  "hideGrokTweets": {
+    "message": "隱藏 Grok 推文"
+  },
+  "hideHistoryNav": {
+    "message": "紀錄"
+  },
+  "hideInlinePrompts": {
+    "message": "隱藏內嵌提示"
+  },
+  "hideJobs": {
+    "message": "隱藏「工作機會」"
+  },
+  "hideLikeMetrics": {
+    "message": "喜歡"
+  },
+  "hideListRetweets": {
+    "message": "隱藏列表中的轉推"
+  },
+  "hideListsNav": {
+    "message": "列表"
+  },
+  "hideLiveBroadcastBar": {
+    "message": "隱藏直播列"
+  },
+  "hideLiveBroadcasts": {
+    "message": "隱藏直播"
+  },
+  "hideManageTimelines": {
+    "message": "隱藏「管理時間軸」按鈕"
+  },
+  "hideMetrics": {
+    "message": "隱藏互動數據"
+  },
+  "hideMoney": {
+    "message": "隱藏 Money"
+  },
+  "hideMoreFromThisAuthor": {
+    "message": "隱藏「這位作者的更多內容」"
+  },
+  "hideMoreSlideOutMenuItemsOptions_desktop": {
+    "message": "隱藏「更多」選單中你用不到的項目"
+  },
+  "hideNavigationItemsOptions": {
+    "message": "隱藏導覽項目"
+  },
+  "hideNotificationLikes": {
+    "message": "在通知中隱藏「喜歡」"
+  },
+  "hideNotificationRecommendations": {
+    "message": "在通知中隱藏推薦內容"
+  },
+  "hideNotificationRetweets": {
+    "message": "在通知中隱藏轉推"
+  },
+  "hideNotifications": {
+    "message": "隱藏通知"
+  },
+  "hidePaidPartnerships": {
+    "message": "隱藏付費合作推文"
+  },
+  "hidePremiumReplies": {
+    "message": "隱藏 Premium 藍勾勾帳號的回覆"
+  },
+  "hidePremiumUpsells": {
+    "message": "隱藏 Premium 推銷"
+  },
+  "hideProfileHeaderMetrics": {
+    "message": "個人檔案頁首數據"
+  },
+  "hideProfileRetweets": {
+    "message": "在使用者個人檔案中隱藏轉推"
+  },
+  "hideQuoteTweetMetrics": {
+    "message": "引用推文"
+  },
+  "hideQuotesFromCount": {
+    "message": "已靜音的使用者（$COUNT$）",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "hideReplyMetrics": {
+    "message": "回覆"
+  },
+  "hideRetweetMetrics": {
+    "message": "轉推"
+  },
+  "hideSeeNewTweets": {
+    "message": "隱藏新推文彈出提示"
+  },
+  "hideShareTweetButton": {
+    "message": "隱藏分享按鈕"
+  },
+  "hideSidebarContent": {
+    "message": "隱藏側邊欄內容"
+  },
+  "hideSortRepliesMenu": {
+    "message": "隱藏「排序回覆」選單"
+  },
+  "hideSpacesNav": {
+    "message": "建立你的語音空間"
+  },
+  "hideSubscriptions": {
+    "message": "隱藏「訂閱」"
+  },
+  "hideSuggestedContentSearch": {
+    "message": "隱藏搜尋中的推薦內容"
+  },
+  "hideSuggestedContentTimeline": {
+    "message": "隱藏推薦內容"
+  },
+  "hideSuggestedFollows": {
+    "message": "隱藏推薦跟隨"
+  },
+  "hideTimelineTweetBox": {
+    "message": "隱藏「有什麼新鮮事？」發文框"
+  },
+  "hideTodaysNews": {
+    "message": "隱藏「今日新聞」"
+  },
+  "hideUnavailableQuoteTweets": {
+    "message": "隱藏無法顯示和已靜音的推文"
+  },
+  "hideUnusedUiItemsOptions": {
+    "message": "隱藏你用不到的介面項目"
+  },
+  "hideVerifiedTabs": {
+    "message": "隱藏「已認證的跟隨者」分頁"
+  },
+  "hideViewActivityLinks": {
+    "message": "隱藏「查看動態」連結"
+  },
+  "hideViews": {
+    "message": "隱藏觀看次數"
+  },
+  "hideWhatsHappening": {
+    "message": "隱藏「現正熱門」"
+  },
+  "homeTimelineOptions": {
+    "message": "首頁時間軸"
+  },
+  "importSettings": {
+    "message": "匯入"
+  },
+  "importSettingsLabel": {
+    "message": "匯入設定"
+  },
+  "importSettingsInfo": {
+    "message": "會取代這個瀏覽器中的設定"
+  },
+  "importSettingsSyncedInfo": {
+    "message": "會取代你在各瀏覽器間同步的設定"
+  },
+  "invalidJsonFile": {
+    "message": "JSON 檔案無效：$ERROR$",
+    "placeholders": {
+      "ERROR": {
+        "content": "$1"
+      }
+    }
+  },
+  "invalidSettings": {
+    "message": "設定無效：$KEYS$",
+    "placeholders": {
+      "KEYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "invalidSettingsSchemaVersion": {
+    "message": "設定格式版本缺少或無效。請選擇使用「匯出設定」建立的設定匯出檔"
+  },
+  "lightModeTheme": {
+    "message": "淺色模式主題"
+  },
+  "mediaOptions": {
+    "message": "媒體"
+  },
+  "mutableQuoteTweets": {
+    "message": "允許將引用推文靜音"
+  },
+  "mutedTweetsCount": {
+    "message": "已靜音的推文（$COUNT$）",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "mutedWords": {
+    "message": "在所有地方靜音文字"
+  },
+  "mutedWordsInfo": {
+    "message": "隱藏包含特定字詞、片語或模式的推文，每行一個"
+  },
+  "navBaseFontSize": {
+    "message": "導覽列使用一般文字大小"
+  },
+  "navDensity": {
+    "message": "導覽列密度"
+  },
+  "needMoreRoom": {
+    "message": "需要更大的空間嗎？"
+  },
+  "newerSettingsSchemaVersion": {
+    "message": "這個設定匯出檔使用較新的格式。只能匯入這個版本的 Control Panel for Twitter 支援的設定"
+  },
+  "noFileSelected": {
+    "message": "未選擇檔案"
+  },
+  "noMatchingFeatures": {
+    "message": "沒有符合的功能"
+  },
+  "noSettingsObject": {
+    "message": "JSON 檔案中找不到設定物件"
+  },
+  "notifications": {
+    "message": "通知"
+  },
+  "openInTabLink": {
+    "message": "在分頁中開啟"
+  },
+  "openOptionsPage": {
+    "message": "開啟選項頁面"
+  },
+  "option_automatic": {
+    "message": "自動"
+  },
+  "option_badges": {
+    "message": "只隱藏徽章"
+  },
+  "option_comfortable": {
+    "message": "寬鬆"
+  },
+  "option_compact": {
+    "message": "緊湊"
+  },
+  "option_default": {
+    "message": "預設"
+  },
+  "option_dim": {
+    "message": "昏暗"
+  },
+  "option_hide": {
+    "description": "Option for hiding things",
+    "message": "隱藏"
+  },
+  "option_ignore": {
+    "description": "Option for not changing existing Twitter functionality - we don't use 'Ignore' for this in English as it could be mistaken to mean 'Hide'",
+    "message": "不變更"
+  },
+  "option_large": {
+    "message": "大"
+  },
+  "option_legacy": {
+    "message": "舊版"
+  },
+  "option_light": {
+    "message": "淺色"
+  },
+  "option_lightsOut": {
+    "message": "關燈"
+  },
+  "option_liked": {
+    "message": "喜歡"
+  },
+  "option_mostRecent": {
+    "message": "最新"
+  },
+  "option_popular": {
+    "message": "熱門"
+  },
+  "option_recent": {
+    "message": "最近"
+  },
+  "option_relevant": {
+    "message": "相關"
+  },
+  "option_separate": {
+    "description": "Option for showing Retweets or Quote Tweets in a separate tab from the main timeline",
+    "message": "在獨立分頁中顯示"
+  },
+  "option_small": {
+    "message": "小"
+  },
+  "option_xLarge": {
+    "message": "特大"
+  },
+  "option_xSmall": {
+    "message": "特小"
+  },
+  "optionsPageExportSettingsNote": {
+    "message": "請在選項頁面匯出設定"
+  },
+  "optionsPageImportSettingsNote": {
+    "message": "請在選項頁面匯入設定"
+  },
+  "optionsStyle": {
+    "message": "選項頁面樣式"
+  },
+  "otherPagesOptions": {
+    "message": "其他頁面"
+  },
+  "premiumBlueChecks": {
+    "message": "Premium 藍勾勾"
+  },
+  "premiumBlueChecksOption_replace": {
+    "message": "使用 Twitter Blue 標誌"
+  },
+  "preventNextVideoAutoplay": {
+    "message": "不要自動播放下一部影片"
+  },
+  "preventNextVideoAutoplayInfo": {
+    "message": "影片會改為重複播放"
+  },
+  "quoteTweets": {
+    "message": "引用推文"
+  },
+  "reduceAlgorithmicContentOptions": {
+    "message": "移除演算法推薦的內容"
+  },
+  "reduceEngagementOptions": {
+    "message": "減少「互動誘因」"
+  },
+  "reducedInteractionMode": {
+    "message": "隱藏推文動作列"
+  },
+  "reducedInteractionModeInfo": {
+    "message": "隱藏推文下方的動作列，之後只能透過回覆來互動"
+  },
+  "refreshRequired": {
+    "message": "變更需要重新整理頁面才會生效"
+  },
+  "removeSidebarPanelGradients": {
+    "message": "移除側邊欄面板的漸層"
+  },
+  "restoreLinkHeadlines": {
+    "message": "恢復 Twitter 連結預覽"
+  },
+  "restoreOtherInteractionLinks": {
+    "message": "恢復轉推和喜歡連結"
+  },
+  "restoreQuoteTweetsLink": {
+    "message": "恢復「引用推文」連結"
+  },
+  "retweets": {
+    "message": "轉推"
+  },
+  "revertMediaCarousel": {
+    "message": "還原媒體輪播"
+  },
+  "revertProfileTabs": {
+    "message": "還原個人檔案分頁的變更"
+  },
+  "revertTwemoji": {
+    "message": "還原為 Twemoji"
+  },
+  "revertXBranding": {
+    "message": "恢復 Twitter 品牌"
+  },
+  "saveAndApply": {
+    "message": "儲存並套用"
+  },
+  "searchFeatures": {
+    "message": "搜尋功能…"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "settingsExportFailed": {
+    "message": "無法匯出設定，請再試一次。"
+  },
+  "settingsExtensionMismatch": {
+    "message": "這個設定檔不屬於本擴充功能。請選擇由本擴充功能建立的設定匯出檔。"
+  },
+  "settingsImportFailed": {
+    "message": "匯入失敗。這個瀏覽器中的設定沒有變更，請再試一次"
+  },
+  "settingsImported": {
+    "message": "已匯入設定"
+  },
+  "settingsMigrationFailed": {
+    "message": "無法將這個設定檔轉換成目前的格式，沒有變更任何設定。"
+  },
+  "settingsNotImported": {
+    "message": "未匯入設定"
+  },
+  "sharedTweetsOptions": {
+    "message": "其他使用者分享的推文"
+  },
+  "showBookmarkButtonUnderFocusedTweets": {
+    "message": "在推文頁面顯示"
+  },
+  "showPremiumReplyBusiness": {
+    "message": "顯示已認證的商家帳號"
+  },
+  "showPremiumReplyFollowedBy": {
+    "message": "顯示有跟隨我的帳號"
+  },
+  "showPremiumReplyFollowersCount": {
+    "message": "顯示跟隨者超過 $AMOUNT$ 的帳號",
+    "placeholders": {
+      "AMOUNT": {
+        "content": "$1",
+        "example": "1 million"
+      }
+    }
+  },
+  "showPremiumReplyFollowersCountAmount": {
+    "message": "跟隨者人數"
+  },
+  "showPremiumReplyFollowing": {
+    "message": "顯示我跟隨的帳號"
+  },
+  "showPremiumReplyGovernment": {
+    "message": "顯示已認證的政府帳號"
+  },
+  "showRelevantPeople": {
+    "message": "在推文頁面顯示「相關人士」"
+  },
+  "sidebar": {
+    "message": "側邊欄"
+  },
+  "sortReplies": {
+    "message": "回覆的預設排序"
+  },
+  "sortRepliesInfo": {
+    "message": "由於 X 的錯誤，依「喜歡」排序會打亂回覆的順序"
+  },
+  "syncSettings": {
+    "message": "在這個瀏覽器同步設定"
+  },
+  "syncSettingsDisabledInfo": {
+    "message": "同步關閉時，變更只會保留在這個瀏覽器。開啟同步後，這個瀏覽器的設定會被你已同步的設定取代"
+  },
+  "themeFollowButtons": {
+    "message": "使用主題色"
+  },
+  "timelineContentOptions": {
+    "message": "時間軸內容"
+  },
+  "tweetMediaGrid": {
+    "message": "以格狀排列顯示圖片"
+  },
+  "tweakQuoteTweetsPage": {
+    "message": "精簡引用推文頁面"
+  },
+  "tweakQuoteTweetsPageInfo": {
+    "message": "隱藏被引用的推文"
+  },
+  "tweetActionsOptions": {
+    "message": "推文動作"
+  },
+  "tweetPageOptions": {
+    "message": "推文頁面"
+  },
+  "uiImprovementsOptions": {
+    "message": "介面改善"
+  },
+  "uiTweaksOptions": {
+    "message": "介面微調"
+  },
+  "unblurSensitiveContent": {
+    "message": "顯示敏感內容"
+  },
+  "uninvertFollowButtons": {
+    "message": "取消反轉「跟隨」按鈕"
+  },
+  "unknownSettings": {
+    "message": "這個檔案包含這個版本無法辨識的設定：$KEYS$。請先更新擴充功能再匯入。",
+    "placeholders": {
+      "KEYS": {
+        "content": "$1"
+      }
+    }
+  },
+  "unmuteButtonText": {
+    "description": "Button used in the options page to unmute a muted Quote Tweet",
+    "message": "取消靜音"
+  },
+  "unsupportedSettingsSchemaVersion": {
+    "message": "這個設定檔使用不支援的格式。請更新擴充功能後再試一次。"
+  },
+  "xFeaturesOptions": {
+    "message": "X 功能"
+  },
+  "xFixesOptions": {
+    "message": "X 修正"
+  }
+}
